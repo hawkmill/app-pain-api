@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.hawkmill/app-pain-api",
   "title": "App Pain API",
-  "description": "Clustered pain points from app-store, WordPress plugin and Chrome extension reviews. No key needed.",
-  "version": "1.1.0",
+  "description": "Pain points from Google Play, App Store, WordPress plugin and Chrome extension reviews. No key.",
+  "version": "1.1.1",
   "websiteUrl": "https://hawkmill.com/docs#mcp",
   "repository": {
     "url": "https://github.com/hawkmill/app-pain-api",
